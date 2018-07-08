@@ -41,4 +41,5 @@
 
     另外,矩阵乘法针对cache的优化算法,以及程序中的一些优化技巧参见此:
          https://www.leiphone.com/news/201704/Puevv3ZWxn0heoEv.html
+    还有这篇论文https://www.cs.utexas.edu/users/pingali/CS378/2008sp/papers/gotoPaper.pdf
     
