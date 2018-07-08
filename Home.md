@@ -38,4 +38,7 @@
     另外的一些可能有用的想法:
          使用权重剪枝的方法将矩阵变成稀疏矩阵
          参考https://arxiv.org/pdf/1702.03044.pdf,实现分组训练
+
+    另外,矩阵乘法针对cache的优化算法,以及程序中的一些优化技巧参见此:
+         https://www.leiphone.com/news/201704/Puevv3ZWxn0heoEv.html
     
