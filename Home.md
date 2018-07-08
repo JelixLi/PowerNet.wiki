@@ -32,16 +32,16 @@ xnor是对于一整层所有通道的权重只有一个误差参数,所以我们
 8bit,所以最终我们的矩阵维度变成了K/8,也就是说可以有8倍的加速.同理可验证当每个数使用2bit或者
 4bit近似时维度同样减少8倍.
 
-现在便是如何近似的问题,我们可以考虑用1bit,优化方程和https://arxiv.org/pdf/1603.05279.pdf
-一样,也可以用2bit,优化方法见此https://arxiv.org/pdf/1605.04711.pdf.
+现在便是如何近似的问题,我们可以考虑用1bit,优化方程和[here](https://arxiv.org/pdf/1603.05279.pdf)
+一样,也可以用2bit,优化方法见此[here](https://arxiv.org/pdf/1605.04711.pdf).
 
 目前网络模型选的是SqueezeNet,只有1X1和3X3的卷积,为了保证精度,目前1X1的卷积不进行bit量化.
     
 另外的一些可能有用的想法:
-     使用权重剪枝的方法将矩阵变成稀疏矩阵
-     参考https://arxiv.org/pdf/1702.03044.pdf,实现分组训练
+         使用权重剪枝的方法将矩阵变成稀疏矩阵
+         参考[here](https://arxiv.org/pdf/1702.03044.pdf),实现分组训练
 
 另外,矩阵乘法针对cache的优化算法,以及程序中的一些优化技巧参见此:
          https://www.leiphone.com/news/201704/Puevv3ZWxn0heoEv.html
-    还有这篇论文https://www.cs.utexas.edu/users/pingali/CS378/2008sp/papers/gotoPaper.pdf
+         还有这篇论文https://www.cs.utexas.edu/users/pingali/CS378/2008sp/papers/gotoPaper.pdf
     
