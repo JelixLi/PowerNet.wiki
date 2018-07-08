@@ -8,4 +8,4 @@
     好了，现在开始正式历程。
     
         First，先来说说[Xnor-Net](https://arxiv.org/pdf/1603.05279.pdf)，算法的思想是在原来的
-    bit-nn的基础上引入了近似系数，[This link](http://example.net/)
+    bit-nn的基础上引入了近似系数，[]()
