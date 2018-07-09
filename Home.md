@@ -36,6 +36,7 @@ xnor是对于一整层所有通道的权重只有一个误差参数,所以我们
 位是一个字节,也就是说一个字节对应访存一次,运算一次,可以看成是常数时间,而我们经过bit化之后,因为
 一个字节对应8个bit,所以访存一次,运算一次实际上解决了8个数.下面有一个实际的例子帮助理解具体过程.
 ![4](https://github.com/JelixLi/PowerNet/blob/master/IMG_20180710_012558.jpg)
+首先,先对kernel进行im2col
 
 现在便是如何近似的问题,我们可以考虑用1bit,优化方程和[here](https://arxiv.org/pdf/1603.05279.pdf)
 一样,也可以用2bit,优化方法见此[here](https://arxiv.org/pdf/1605.04711.pdf).
