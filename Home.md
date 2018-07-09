@@ -39,6 +39,7 @@ xnor是对于一整层所有通道的权重只有一个误差参数,所以我们
 首先,先对kernel进行im2col
 ![5](https://github.com/JelixLi/PowerNet/blob/master/IMG_20180710_012529.jpg)
 接下来,再对输入im2col
+![6](https://github.com/JelixLi/PowerNet/blob/master/IMG_20180710_012513.jpg)
 现在便是如何近似的问题,我们可以考虑用1bit,优化方程和[here](https://arxiv.org/pdf/1603.05279.pdf)
 一样,也可以用2bit,优化方法见此[here](https://arxiv.org/pdf/1605.04711.pdf).
 
