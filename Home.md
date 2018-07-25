@@ -46,8 +46,9 @@ xnor是对于一整层所有通道的权重只有一个误差参数,所以我们
 
 目前网络模型选的是SqueezeNet,只有1X1和3X3的卷积,为了保证精度,目前1X1的卷积不进行bit量化.
     
-为了适应GPU，重新设计网络模型如下
+为了利用GPU，重新设计网络模型如下
 ![img11](https://github.com/JelixLi/PowerNet/blob/master/IMG_20180723_183113.jpg)
+![img12](https://github.com/JelixLi/PowerNet/blob/master/IMG_20180723_190246.jpg)
 另外的一些可能有用的想法:
          使用权重剪枝的方法将矩阵变成稀疏矩阵
          参考[here](https://arxiv.org/pdf/1702.03044.pdf),实现分组训练
